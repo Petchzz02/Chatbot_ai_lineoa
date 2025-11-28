@@ -1,0 +1,26 @@
+{
+  "name": "chatbot_ai_lineoa",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Petchzz02/Chatbot_ai_lineoa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Petchzz02/Chatbot_ai_lineoa/issues"
+  },
+  "homepage": "https://github.com/Petchzz02/Chatbot_ai_lineoa#readme",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@line/bot-sdk": "^10.5.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
